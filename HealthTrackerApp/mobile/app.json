@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "HealthTracker",
+    "slug": "HealthTracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.healthtracker",
+      "infoPlist": {
+        "NSMotionUsageDescription": "HealthTracker are nevoie de acces la senzorul de mișcare pentru a-ți număra pașii zilnici."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": ["android.permission.ACTIVITY_RECOGNITION"], 
+      "package": "com.healthtracker",
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
